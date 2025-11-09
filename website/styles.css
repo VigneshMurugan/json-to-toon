@@ -149,12 +149,60 @@ textarea::placeholder {
     transform: translateY(0);
 }
 
+/* Ad containers */
+.ad-container {
+    margin: 2rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ad-banner-top {
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.ad-banner-middle {
+    margin: 3rem 0;
+}
+
+.ad-banner-bottom {
+    margin: 2rem 0 1rem 0;
+}
+
+.ad-sidebar {
+    min-height: 300px;
+    margin: 0;
+}
+
+/* AdSense responsive styling */
+.adsbygoogle {
+    display: block;
+    width: 100%;
+}
+
+/* Hide ads in development/when AdSense is not configured */
+.ad-container:empty::after {
+    content: "Advertisement";
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
 /* Info section */
 .info-section {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 300px;
     gap: 2rem;
     margin-bottom: 2rem;
+    align-items: start;
 }
 
 .info-card {
@@ -270,6 +318,10 @@ footer a:hover {
     .info-section {
         grid-template-columns: 1fr;
     }
+    
+    .ad-sidebar {
+        min-height: 200px;
+    }
 }
 
 @media (max-width: 768px) {
@@ -300,6 +352,16 @@ footer a:hover {
     
     .btn {
         width: 100%;
+    }
+    
+    .ad-container {
+        margin: 1rem 0;
+        padding: 0.5rem;
+        min-height: 80px;
+    }
+    
+    .ad-sidebar {
+        min-height: 150px;
     }
 }
 

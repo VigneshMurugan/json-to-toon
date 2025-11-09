@@ -212,8 +212,27 @@ clearBtn.addEventListener('click', () => {
   showSuccess('All fields cleared!');
 });
 
+// Initialize Google AdSense ads
+function initializeAds() {
+  try {
+    // Only initialize if adsbygoogle is available
+    if (typeof adsbygoogle !== 'undefined') {
+      // Push all ad units
+      const adElements = document.querySelectorAll('.adsbygoogle');
+      adElements.forEach(() => {
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      });
+    }
+  } catch (error) {
+    console.log('AdSense not loaded or configured');
+  }
+}
+
 // Auto-convert on load with the default JSON
 document.addEventListener('DOMContentLoaded', () => {
   // Trigger conversion for the default JSON
   jsonToToonBtn.click();
+  
+  // Initialize ads after a short delay
+  setTimeout(initializeAds, 1000);
 });
