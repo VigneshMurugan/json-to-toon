@@ -1,0 +1,52 @@
+{
+  "name": "json-to-toon",
+  "version": "1.0.0",
+  "description": "A TypeScript library for converting between JSON and TOON formats - a structured, human-readable representation of JSON data",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "keywords": [
+    "json",
+    "toon",
+    "converter",
+    "typescript",
+    "parser",
+    "serializer",
+    "data-format",
+    "structured-data",
+    "human-readable"
+  ],
+  "author": "Vignesh Murugan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vigneshmurugan/json-to-toon.git"
+  },
+  "homepage": "https://github.com/vigneshmurugan/json-to-toon#readme",
+  "bugs": {
+    "url": "https://github.com/vigneshmurugan/json-to-toon/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.28",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ]
+}

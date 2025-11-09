@@ -1,0 +1,25 @@
+{
+  "name": "json-to-toon-converter-website",
+  "version": "1.0.0",
+  "description": "A web interface for converting JSON to TOON format",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "build": "echo 'Static site - no build needed'",
+    "start": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "json",
+    "toon",
+    "converter",
+    "web",
+    "static"
+  ],
+  "author": "Vignesh Murugan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vigneshmurugan/json-to-toon-converter.git"
+  },
+  "homepage": "https://json-to-toon-converter.vercel.app"
+}
